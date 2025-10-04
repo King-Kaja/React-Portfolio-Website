@@ -7,7 +7,7 @@ return (<div>
       <p>
         My mission is to apply my education into a professional field.
         <br></br>
-        Learn more about me in my About Me page <Link to="/about">About</Link>
+        Learn more about me in my <Link to="/about">About Me</Link> page
       </p>
     </div>)
 }
