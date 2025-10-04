@@ -1,3 +1,10 @@
+/*
+ * Contact.jsx
+ * Author: Kajamugesh Raneethran
+ * Student Number : 301547575
+ * Date: October 3, 2025
+ */
+
 import React, { useState } from "react";
 import { useNavigate } from "react-router-dom";
 

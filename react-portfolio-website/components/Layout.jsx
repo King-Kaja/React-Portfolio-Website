@@ -1,3 +1,10 @@
+/*
+ * Layout.jsx
+ * Author: Kajamugesh Raneethran
+ * Student Number : 301547575
+ * Date: October 3, 2025
+ */
+
 import React from 'react';
 import { Link } from 'react-router-dom';
 import logo from '../src/assets/logo.png'

@@ -1,3 +1,10 @@
+/*
+ * Home.jsx
+ * Author: Kajamugesh Raneethran
+ * Student Number : 301547575
+ * Date: October 3, 2025
+ */
+
 import { Link } from 'react-router-dom';
 
 export default function Home() {

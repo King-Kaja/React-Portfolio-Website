@@ -1,3 +1,10 @@
+/*
+ * About.jsx
+ * Author: Kajamugesh Raneethran
+ * Student Number : 301547575
+ * Date: October 3, 2025
+ */
+
 import resume from "./assets/resume.pdf"
 import headshot from "./assets/headshot.jpg"
 

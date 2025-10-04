@@ -1,3 +1,10 @@
+/*
+ * Project.jsx
+ * Author: Kajamugesh Raneethran
+ * Student Number : 301547575
+ * Date: October 3, 2025
+ */
+
 import alien from './assets/Project images/alien.png'
 import discord from './assets/Project images/discord.jpg'
 import website from './assets/Project images/website.png'
